@@ -2,7 +2,7 @@
 **White Paper**  
 **Date:** October 2023  
 **Subject:** Applied Cognitive Science in Executive Leadership  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 
 ---
 ## Executive Summary
@@ -251,5 +251,5 @@ That choice determines everything.
 *   **Zeigarnik Effect:** The cognitive pressure created by unresolved situations; a driver of premature decision-making.
 
 ---
-**Author:** [F. Dion, Ph.D.](https://orcid.org/0009-0008-2558-4897)  
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Architecture of Decision: Leveraging Psychodynamic Collapse for Strategic Agency and Leadership Resilience*. TUOS Press. https://doi.org/10.5281/zenodo.18398568
+**Author:** [Dion Fryson, Ph.D.](https://orcid.org/0009-0008-2558-4897)  
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Architecture of Decision: Leveraging Psychodynamic Collapse for Strategic Agency and Leadership Resilience*. TUOS Press. https://doi.org/10.5281/zenodo.18398568
